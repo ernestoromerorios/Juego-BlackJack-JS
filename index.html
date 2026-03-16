@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Black Jack</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <script src="main.js" defer></script>
+    <h1>BlackJack</h1>
+    <div class="botones">
+        <button id="jugar">Jugar</button>
+        <button id="pedir">Pedir carta</button>
+        <button id="plantarse">Plantarse</button>
+    </div>
+    <hr>
+
+    <div class="mesa">
+        <div class="lado jugador">
+            <h2>Jugador</h2>
+            <h2>Puntuación: <span id="jugador"></span></h2>
+            <div id="cartas-jugador" class="zona-cartas"></div>
+        </div>
+
+        <div id="mazo" class="lado mazo">
+            ░░░░░░<br>
+            ░░░░░░<br>
+            ░░░░░░<br>
+            ░░░░░░
+        </div>
+
+        <div class="lado maquina">
+            <h2>Máquina</h2>
+            <h2>Puntuación: <span id="maquina"></span></h2>
+            <div id="cartas-maquina" class="zona-cartas"></div>
+        </div>
+    </div>
+    
+</body>
+</html>
